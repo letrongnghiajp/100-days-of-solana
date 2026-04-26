@@ -7,13 +7,13 @@ import {
 const rpc = createSolanaRpc(devnet("https://api.devnet.solana.com"));
 const wallet = await generateKeyPairSigner();
 
-console.log("Wallet address:", wallet.address);
-console.log("\n--- Go to https://faucet.solana.com/ and airdrop SOL to this address ---");
-console.log("--- Then run this script again with the same address to check the balance ---\n");
+console.log("Wallet address:", "HyZSV5DSpX1qe2c6hLXNTqnovFw256EJbaKvXgUXqrqo");
+// console.log("\n--- Go to https://faucet.solana.com/ and airdrop SOL to this address ---");
+// console.log("--- Then run this script again with the same address to check the balance ---\n");
 
 // To check a specific address you've already funded, replace the line below:
-// const { value: balance } = await rpc.getBalance(address("YOUR_ADDRESS_HERE")).send();
-const { value: balance } = await rpc.getBalance(wallet.address).send();
+//const { value: balance } = await rpc.getBalance(address("HyZSV5DSpX1qe2c6hLXNTqnovFw256EJbaKvXgUXqrqo")).send();
+const { value: balance } = await rpc.getBalance("HyZSV5DSpX1qe2c6hLXNTqnovFw256EJbaKvXgUXqrqo").send();
 const balanceInSol = Number(balance) / 1_000_000_000;
 
 console.log(`Balance: ${balanceInSol} SOL`);
